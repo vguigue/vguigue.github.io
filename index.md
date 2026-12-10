@@ -20,6 +20,10 @@ My favorite application areas are **NLP**, **Recommendation Systems** and **Time
 
 <!-- news:start -->
 
+Atelier SFDS *IA pour la recherche en statistique* <BR>
+Animé avec **Cyril Labbé** & **Benjamin Piwowarski** <BR>
+30 novembre et 1er décembre 2026, IHP, Paris [lien 1](https://vguigue.github.io/LLM-26)[lien 2](https://teaching.piwowarski.fr/2026-27/sdfs/)
+
 Interview *AI4Diet : L’intelligence artificielle pour optimiser les rations*<BR>
 La Revue de l'Alimentation Animale, 2 Novembre 2026 [lien](https://www.revue-alimentation-animale.fr/dossier/raa-801-ai4diet/)
 
@@ -31,9 +35,6 @@ AgroParisTech, November 10th, 2026 [pdf](pres/Tr_AgroParisTech_AI.pdf)
 
 Ecole d'automne ETLMIC, thème 1, co-animé avec **Rémy Decoupes** *Des modèles de langue à l'extraction d'information*<BR>
 Saint Affrique, 26-30 Octobre 2026 [pdf](pres/ETLMIC-26.pdf) [site](https://etlmic.pages-forge.inrae.fr/web/)
-
-Advanced courses, Lifelong learning *Unsupervised Learning* <BR>
-Sorbonne University Abu Dhabi (SUAD), October 19th-22nd, 2026
 
 <!-- news:end -->
 

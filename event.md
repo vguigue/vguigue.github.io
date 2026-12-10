@@ -6,6 +6,10 @@
 
 [↑ top](#top)
 
+Atelier SFDS *IA pour la recherche en statistique* <BR>
+Animé avec **Cyril Labbé** & **Benjamin Piwowarski** <BR>
+30 novembre et 1er décembre 2026, IHP, Paris [lien 1](https://vguigue.github.io/LLM-26)[lien 2](https://teaching.piwowarski.fr/2026-27/sdfs/)
+
 Interview *AI4Diet : L’intelligence artificielle pour optimiser les rations*<BR>
 La Revue de l'Alimentation Animale, 2 Novembre 2026 [lien](https://www.revue-alimentation-animale.fr/dossier/raa-801-ai4diet/)
 

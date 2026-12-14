@@ -6,6 +6,9 @@
 
 [↑ top](#top)
 
+Présentation *Fonctionnement et usages des modèles de langue*<BR>
+14 décembre 2026, DU IA en santé, du médicament au patient [pdf](pres/DUIA-26.pdf)
+
 Atelier SFDS *IA pour la recherche en statistique* <BR>
 Animé avec **Cyril Labbé** & **Benjamin Piwowarski** <BR>
 30 novembre et 1er décembre 2026, IHP, Paris [lien 1](https://vguigue.github.io/LLM-26)[lien 2](https://teaching.piwowarski.fr/2026-27/sdfs/)

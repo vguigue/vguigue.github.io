@@ -20,6 +20,9 @@ My favorite application areas are **NLP**, **Recommendation Systems** and **Time
 
 <!-- news:start -->
 
+Présentation *Fonctionnement et usages des modèles de langue*<BR>
+14 décembre 2026, DU IA en santé, du médicament au patient [pdf](pres/DUIA-26.pdf)
+
 Atelier SFDS *IA pour la recherche en statistique* <BR>
 Animé avec **Cyril Labbé** & **Benjamin Piwowarski** <BR>
 30 novembre et 1er décembre 2026, IHP, Paris [lien 1](https://vguigue.github.io/LLM-26)[lien 2](https://teaching.piwowarski.fr/2026-27/sdfs/)
@@ -32,9 +35,6 @@ ISST, Paris 1, Bourg-la-Reine, 16 novembre 2026 [pdf 1](pres/IA-travail-1-26.pdf
 
 Presentation with **Antoine Cornuejols** *Teaching Computer Science & AI at AgroParisTech* <BR>
 AgroParisTech, November 10th, 2026 [pdf](pres/Tr_AgroParisTech_AI.pdf)
-
-Ecole d'automne ETLMIC, thème 1, co-animé avec **Rémy Decoupes** *Des modèles de langue à l'extraction d'information*<BR>
-Saint Affrique, 26-30 Octobre 2026 [pdf](pres/ETLMIC-26.pdf) [site](https://etlmic.pages-forge.inrae.fr/web/)
 
 <!-- news:end -->
 
